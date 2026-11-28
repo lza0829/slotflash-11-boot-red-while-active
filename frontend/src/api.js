@@ -16,9 +16,11 @@ export const api = {
   createOrder: (body) => j("/api/写闪单", { method: "POST", body: JSON.stringify(body) }),
   closeOrder: (id) => j(`/api/写闪单/${id}/收口`, { method: "POST" }),
   boot: () => j("/api/启动链"),
+  bootPolicy: () => j("/api/启动链/口径"),
   switchSlot: (body) => j("/api/启动链/切槽", { method: "POST", body: JSON.stringify(body) }),
   setBootColor: (boardId, body) =>
     j(`/api/启动链/${boardId}/探针色`, { method: "POST", body: JSON.stringify(body) }),
+  gaps: (openOnly = false) => j(`/api/服役缺口?open_only=${openOnly}`),
   policy: () => j("/api/回退拨"),
   setPolicy: (body) => j("/api/回退拨", { method: "POST", body: JSON.stringify(body) }),
   align: () => j("/api/校验"),

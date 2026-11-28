@@ -16,7 +16,9 @@ export default function Policy() {
   return (
     <section className="panel">
       <h1>回退拨</h1>
-      <p className="muted">写闪或切槽失败时，硬退回旧槽还是挂可核缺口，由拨杆口径决定（功能题再钉死）。</p>
+      <p className="muted">
+        写闪或切槽失败时的回退口径。红灯服役已钉死为「现运行挂缺口」：现运行槽连红不降空闲，只挂可核缺口，翻绿自动消缺。
+      </p>
       <div className="row">
         <select value={mode} onChange={(e) => setMode(e.target.value)}>
           <option value="失败硬退">失败硬退</option>

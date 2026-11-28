@@ -41,7 +41,7 @@ def seed_if_empty() -> None:
     )
     conn.execute(
         "INSERT INTO slots(board_id, slot_key, role, firmware_id, write_state, boot_color) VALUES (?,?,?,?,?,?)",
-        (2, "B", "现运行", 1, "完好", "绿"),
+        (2, "B", "现运行", 1, "完好", "黄"),
     )
     conn.execute(
         "INSERT INTO boot_chain(board_id, pending_slot, color, fail_streak, updated_at) VALUES (?,?,?,?,?)",
